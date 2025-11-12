@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Project Name  
+**Building and Monitoring a Containerized URL Shortener Service**
 
-## Getting Started
+---
 
-First, run the development server:
+## 👥 Team Members  
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Sameh Reda Makram Labib  
+- Mazen Yasser Mohamed Hussein  
+- Ahmed Saad El Sayed El Abd  
+- Ziad Ahmed Sabry Abd El Fataah  
+- Ibrahim ELsayed Ibrahim Elnaggar  
+- Omar Mohamed Abdulmonem Ali  
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎯 Objective  
 
-## Learn More
+Design, containerize, and monitor a scalable URL shortener service. The project aims to provide a simple yet efficient application for generating and managing short links, while ensuring visibility into system performance through integrated monitoring tools (Prometheus and Grafana). All components will be deployed and orchestrated locally using Docker.  
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📖 Description  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+This project focuses on developing a lightweight web application that shortens URLs, stores the mapping data, and manages redirections.  
 
-## Deploy on Vercel
+- The application will be **containerized** to guarantee portability and consistency across environments.  
+- The service will be **instrumented with metrics**, enabling performance monitoring.  
+- **Prometheus** will collect metrics and **Grafana** will visualize them through interactive dashboards.  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This setup provides both functionality and observability in a unified environment.  
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📅 4-Week Project Plan  
+
+### **Week 1 – Project Setup & Basics**  
+- Finalize project requirements and architecture  
+- Set up GitHub repository and initial documentation  
+- Develop basic URL shortener logic (shorten & redirect)  
+- Choose and configure the database  
+
+### **Week 2 – Containerization & Persistence**  
+- Write Dockerfile for the application  
+- Configure Docker Compose for multi-service setup  
+- Add database container for persistence  
+- Implement basic error handling & validations  
+
+### **Week 3 – Monitoring & Metrics**  
+- Add application instrumentation for Prometheus  
+- Set up Prometheus for metrics collection  
+- Integrate Grafana and design dashboards  
+- Test system performance under load  
+
+### **Week 4 – Testing & Finalization**  
+- Conduct end-to-end testing of all components  
+- Optimize Docker setup and resource usage  
+- Write final project documentation (README, usage guide)  
+- Prepare project presentation/demo  
